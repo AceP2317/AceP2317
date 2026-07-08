@@ -1,0 +1,31 @@
+# Ian Provencher
+
+**I build tools that make complex operations legible** — interactive supply-chain decision engines, AI orchestration systems, and cross-platform apps. A supply-chain and SAP / MRP / BOM background, paired with the engineering to ship the software that the spreadsheets and ERP screens can't.
+
+🌐 **[appliediqsolutions.com](https://appliediqsolutions.com)** · **[ian-provencher.com](https://ian-provencher.com)**
+
+---
+
+### What I build
+
+- **Supply-chain & operations tooling** — live, interactive tools that turn planning, MRP, and BOM problems into something you can actually see and steer. Domain fluency married to real software.
+- **AI orchestration systems** — Claude Code–driven agents and "second brain" architectures that run real work autonomously, with identity-gated access and privacy firewalls built in from the start.
+- **Cross-platform apps** — desktop and mobile products built with Tauri, Rust, and React.
+
+### Featured
+
+| Project | What it is |
+|---|---|
+| **[AppliedIQ Solutions](https://appliediqsolutions.com)** | Consulting practice + live, interactive supply-chain tool demos. Astro · React islands · Cloudflare Workers. |
+| **[ian-provencher.com](https://ian-provencher.com)** | Personal builder's site — projects, tools, and field notes. |
+| **[Hermes — Living Architecture](https://acep2317.github.io/Hermes-Claude-Brain-Vault/)** | A drillable Context → Containers → Components → Flows diagram of a personal AI second brain, generated from its own infrastructure-as-code. |
+
+### Tech
+
+`TypeScript` · `React` · `Astro` · `Rust` · `Tauri` · `Cloudflare Workers` · `Python` · `Node` · `Claude Code`
+
+**Domain:** supply chain · operations planning · SAP / MRP / BOM
+
+### Reach me
+
+[ian42086@gmail.com](mailto:ian42086@gmail.com) · [appliediqsolutions.com](https://appliediqsolutions.com)
