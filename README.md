@@ -19,6 +19,7 @@
 | **[AppliedIQ Solutions](https://appliediqsolutions.com)** · [source](https://github.com/AceP2317/appliediqsolutions-site) | Consulting practice + live, interactive supply-chain tool demos. Astro · React islands · Cloudflare. |
 | **[ian-provencher.com](https://ian-provencher.com)** · [source](https://github.com/AceP2317/ian-provencher-site) | Personal builder's site — projects, tools, architectures, and field notes. |
 | **[Ian-PDF-Pro](https://github.com/AceP2317/ian-pdf-pro)** | Cross-platform PDF suite — viewer, page organizer, annotation, forms, OCR. Windows + Android. Tauri v2 · Rust · React 19. |
+| **[Command Center OS](https://github.com/AceP2317/command-center-os-template)** | Local-first operations console — a Next.js 16 module system over a JSON file-database with live SSE and an agent-assignment queue. A runnable template with demo data. |
 | **[Hermes — Living Architecture](https://acep2317.github.io/Hermes-Claude-Brain-Vault/)** | A drillable Context → Containers → Components → Flows diagram of a personal AI second brain, generated from its own infrastructure-as-code. |
 
 ### Tech
