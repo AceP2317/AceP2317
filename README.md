@@ -30,4 +30,4 @@
 
 ### Reach me
 
-[ian42086@gmail.com](mailto:ian42086@gmail.com) · [appliediqsolutions.com](https://appliediqsolutions.com)
+[appliediqsolutions.com](https://appliediqsolutions.com)
