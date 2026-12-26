@@ -1,6 +1,6 @@
 # Ian Provencher
 
-**I build tools that make complex operations legible** — interactive supply-chain decision engines, AI orchestration systems, and cross-platform apps. A supply-chain and SAP / MRP / BOM background, paired with the engineering to ship the software that the spreadsheets and ERP screens can't.
+**I audit how complex operations run, and I build tools that make them legible** — interactive supply-chain decision engines, AI orchestration systems, and cross-platform apps. A supply-chain and SAP / MRP / BOM background, paired with the engineering to ship the software that the spreadsheets and ERP screens can't.
 
 🌐 **[appliediqsolutions.com](https://appliediqsolutions.com)** · **[ian-provencher.com](https://ian-provencher.com)**
 
@@ -16,7 +16,7 @@
 
 | Project | What it is |
 |---|---|
-| **[AppliedIQ Solutions](https://appliediqsolutions.com)** · [source](https://github.com/AceP2317/appliediqsolutions-site) | Consulting practice + live, interactive supply-chain tool demos. Astro · React islands · Cloudflare. |
+| **[AppliedIQ Solutions](https://appliediqsolutions.com)** · [source](https://github.com/AceP2317/appliediqsolutions-site) | An independent audit practice: how a business runs, and whether an AI tool works on its own cases. Its working demos are open to use. Astro · React islands · Cloudflare. |
 | **[ian-provencher.com](https://ian-provencher.com)** · [source](https://github.com/AceP2317/ian-provencher-site) | Personal builder's site — projects, tools, architectures, and field notes. |
 | **[Ian-PDF-Pro](https://github.com/AceP2317/ian-pdf-pro)** | Cross-platform PDF suite — viewer, page organizer, annotation, forms, OCR. Windows + Android. Tauri v2 · Rust · React 19. |
 | **[Command Center OS](https://github.com/AceP2317/command-center-os-template)** | Local-first operations console — a Next.js 16 module system over a JSON file-database with live SSE and an agent-assignment queue. A runnable template with demo data. |
